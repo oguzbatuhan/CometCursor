@@ -1,0 +1,25 @@
+# Derlenmiş çıktı
+CometCursor
+*.o
+*.dSYM/
+.build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Editör dosyaları
+.vscode/
+.idea/
+*.swp
+*~
+
+# Paketler
+*.zip
